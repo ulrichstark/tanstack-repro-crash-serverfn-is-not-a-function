@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
 
 export function RouteComponent() {
     function upload() {
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 100; i++) {
             uploadDocumentServerFn();
         }
     }
